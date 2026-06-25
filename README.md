@@ -253,19 +253,6 @@ COORDINATOR_MODEL=deepseek-v4-pro:cloud
 | **`flatten_messages_as_text=True`** | Maximizes compatibility with Ollama-hosted models that prefer flat chat history. |
 | **Single `initialize_subagent` tool** | Keeps the coordinator's action space tiny and its behavior predictable. |
 
----
-
-## Roadmap
-
-- [ ] Human-in-the-loop plan approval before sub-agents run
-- [ ] Parallel sub-agent execution for latency reduction
-- [ ] Firecrawl result caching to cut redundant searches
-- [ ] Retry/timeout logic and structured logging for sub-agent calls
-- [ ] OpenTelemetry tracing for observability
-- [ ] `managed_agents` lifecycle handling in smolagents
-- [ ] Web UI wrapper around the CLI
-
----
 
 ## License
 
